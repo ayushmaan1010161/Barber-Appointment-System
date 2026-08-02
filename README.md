@@ -117,6 +117,29 @@ private static final String PASSWORD = "root";
 
 ---
 
+## 🐳 Docker Deployment
+
+You can run the entire application (Tomcat Web Application + MySQL 8 Database) using **Docker** and **Docker Compose**:
+
+### 1. Run with Docker Compose (Recommended)
+```bash
+docker-compose up -d --build
+```
+This automatically:
+- Builds the Tomcat webapp container from `Dockerfile`.
+- Starts a MySQL 8 container initialized with `schema.sql`.
+- Configures environment variables (`DB_HOST=db`, `DB_PORT=3306`, `DB_NAME=barber_db`).
+
+Access the Dockerized app at: `http://localhost:8080`
+
+### 2. Build & Run Dockerfile Manually
+```bash
+docker build -t barber-app .
+docker run -d -p 8080:8080 --name barber_container barber-app
+```
+
+---
+
 ## 📜 License
 
 This project is open-source and available under the [MIT License](LICENSE).
