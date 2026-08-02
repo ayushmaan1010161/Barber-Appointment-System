@@ -1,5 +1,5 @@
-# Use Apache Tomcat 9 with JDK 17
-FROM tomcat:9.0-jdk17-alpine
+# Use official Apache Tomcat 9 with JDK 17 (Temurin)
+FROM tomcat:9.0-jdk17-temurin
 
 # Clear default Tomcat webapps
 RUN rm -rf /usr/local/tomcat/webapps/*
@@ -13,7 +13,7 @@ RUN javac -encoding UTF-8 \
     -d /usr/local/tomcat/webapps/ROOT/WEB-INF/classes \
     /usr/local/tomcat/webapps/ROOT/WEB-INF/classes/com/barber/*.java
 
-# Expose Tomcat default HTTP port
+# Expose HTTP port for Render / Docker
 EXPOSE 8080
 
 # Start Tomcat server
