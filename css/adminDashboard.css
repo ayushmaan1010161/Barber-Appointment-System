@@ -1,0 +1,238 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0d0d0d;
+    color:#fff;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+    background:#000;
+    padding:18px 0;
+    border-bottom:1px solid rgba(212,175,55,.25);
+}
+
+.navbar-brand{
+    color:#D4AF37 !important;
+    font-size:30px;
+    font-family:'Playfair Display',serif;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.logout-btn{
+    text-decoration:none;
+    color:#fff;
+    border:1px solid #D4AF37;
+    padding:10px 22px;
+    border-radius:40px;
+    transition:.3s;
+    font-weight:500;
+}
+
+.logout-btn:hover{
+    background:#D4AF37;
+    color:#000;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    text-align:center;
+    padding:70px 0 40px;
+}
+
+.hero h1{
+    font-size:60px;
+    font-family:'Playfair Display',serif;
+    color:#fff;
+}
+
+.hero p{
+    color:#bdbdbd;
+    margin-top:12px;
+    font-size:18px;
+}
+
+/* ================= CARDS ================= */
+
+.dashboard-card{
+    background:#171717;
+    border:1px solid rgba(212,175,55,.25);
+    border-radius:18px;
+    text-align:center;
+    padding:40px 25px;
+    transition:.35s;
+    height:100%;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 35px rgba(212,175,55,.18);
+}
+
+.dashboard-card i{
+    font-size:55px;
+    color:#D4AF37;
+    margin-bottom:20px;
+}
+
+.dashboard-card h2{
+    color:#D4AF37;
+    font-size:55px;
+    font-weight:700;
+}
+
+.dashboard-card h4{
+    margin-top:10px;
+    color:#fff;
+    font-weight:600;
+}
+
+.dashboard-card p{
+    color:#bdbdbd;
+    margin:15px 0 25px;
+}
+
+/* Button */
+
+.dashboard-btn{
+    display:inline-block;
+    text-decoration:none;
+    background:#D4AF37;
+    color:#000;
+    padding:12px 28px;
+    border-radius:40px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.dashboard-btn:hover{
+    background:#fff;
+    color:#000;
+}
+
+/* ================= RECENT TABLE ================= */
+
+.recent-card{
+    margin-top:70px;
+    background:#171717;
+    border-radius:18px;
+    border:1px solid rgba(212,175,55,.25);
+    overflow:hidden;
+}
+
+.recent-card h2{
+    padding:25px 30px;
+    background:#111;
+    color:#D4AF37;
+    font-family:'Playfair Display',serif;
+    border-bottom:1px solid rgba(212,175,55,.2);
+}
+
+.table{
+    margin:0;
+    color:#fff;
+}
+
+.table thead{
+    background:#1d1d1d;
+}
+
+.table thead th{
+    color:#D4AF37;
+    padding:18px;
+    border:none;
+}
+
+.table tbody td{
+    padding:18px;
+    border-color:#2c2c2c;
+    vertical-align:middle;
+}
+
+.table tbody tr{
+    transition:.3s;
+}
+
+.table tbody tr:hover{
+    background:#232323;
+}
+
+/* Bootstrap Buttons */
+
+.btn-success{
+    background:#198754;
+    border:none;
+}
+
+.btn-danger{
+    border:none;
+}
+
+.btn-secondary{
+    border:none;
+}
+
+/* Status */
+
+.badge{
+    padding:8px 14px;
+    border-radius:20px;
+    font-size:13px;
+}
+
+/* ================= SCROLL ================= */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#D4AF37;
+    border-radius:20px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:992px){
+
+.hero h1{
+    font-size:42px;
+}
+
+.dashboard-card{
+    margin-bottom:20px;
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+    padding:50px 20px 30px;
+}
+
+.hero h1{
+    font-size:34px;
+}
+
+.navbar-brand{
+    font-size:24px;
+}
+
+.logout-btn{
+    padding:8px 16px;
+}
+
+.table{
+    min-width:900px;
+}
+
+}
